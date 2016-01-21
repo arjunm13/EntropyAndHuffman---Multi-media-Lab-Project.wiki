@@ -1,0 +1,2 @@
+Welcome to the EntropyAndHuffman---Multi-media-Lab-Project wiki!
+![](https://github.com/arjunm13/EntropyAndHuffman---Multi-media-Lab-Project/blob/master/Screen%20Shot%202016-01-20%20at%203.23.55%20PM.png?raw=true)
